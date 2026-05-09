@@ -1,0 +1,15 @@
+# Compiled executables
+*.exe
+*.o
+*.out
+
+# Folders
+code1/
+
+# Build artifacts
+*.a
+*.so
+
+# IDE
+.vscode/
+.DS_Store
